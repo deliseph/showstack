@@ -1,0 +1,26 @@
+id: dead-case
+en: Dead case
+domain: production-management
+definition_en: >-
+  A road case left empty after the crew unpacks the gear at load-in.
+  A call to move the "deads" can include loose case lids as well as empty
+  cases. Plan a spot where the crew can reach them for load-out. Check with
+  the venue before counting on storage under the stage.
+see_also:
+  - load-in
+  - load-out
+confidence: reported
+tags:
+  - production
+  - vocabulary
+sources:
+  - title: Deads
+    url: https://festivalandeventproduction.com/special-guides/glossary/deads/
+    publisher: Festival and Event Production
+    accessed: 2026-12-26
+  - title: Roadie Dictionary - A List of Touring Terms
+    url: https://www.backstageculture.com/roadie-dictionary-a-list-of-touring-terms/
+    publisher: Backstage Culture
+    accessed: 2026-12-26
+contributed_by: [jeremyjpj0916]
+updated: 2026-12-26
